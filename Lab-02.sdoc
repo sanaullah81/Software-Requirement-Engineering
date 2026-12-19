@@ -1,0 +1,79 @@
+[DOCUMENT]
+TITLE: UniRide - Lab 2
+
+[[SECTION]]
+TITLE: 1. Problem Statement
+
+[REQUIREMENT]
+UID: PROB-001
+STATEMENT: Students and staff use about 25 university buses to travel to campus. Seats are registered on paper, and fees are paid at the accounts counter. Passengers cannot see a bus location or check whether it is full. They often wait at stops without information. Some routes become overcrowded while others have empty seats. Fee disputes take time from transport and accounts staff. Parents cannot confirm whether their children have boarded the bus. The university also lacks reliable information about passenger demand on different routes.
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: 2. Vision Statement
+
+[REQUIREMENT]
+UID: VIS-001
+STATEMENT: For students, staff and parents who need dependable daily transport, UniRide is a campus transport management system that helps users book seats, check fee status and follow bus status in one place. Unlike paper registers and counter payments, UniRide provides the transport office with up-to-date seat availability and demand information for every route.
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: 3. Measurable Objectives
+
+[REQUIREMENT]
+UID: OBJ-001
+STATEMENT: The time required by staff to register seats at the start of each semester shall be reduced from about three working days to under one hour within one term.
+
+[REQUIREMENT]
+UID: OBJ-002
+STATEMENT: The number of fee disputes handled by the accounts office per month shall be reduced by at least 70 percent within two terms.
+
+[REQUIREMENT]
+UID: OBJ-003
+STATEMENT: The percentage of bus trips carrying more passengers than available seats shall be reduced to below 5 percent within one term.
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: 4. In Scope
+
+[REQUIREMENT]
+UID: SCOPE-IN-001
+STATEMENT: The project shall support seat booking and cancellation.
+
+[REQUIREMENT]
+UID: SCOPE-IN-002
+STATEMENT: The project shall show fee payment status for each student.
+
+[REQUIREMENT]
+UID: SCOPE-IN-003
+STATEMENT: Drivers shall be able to report trip start and end.
+
+[REQUIREMENT]
+UID: SCOPE-IN-004
+STATEMENT: The project shall provide passenger lists for each bus to gate security.
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: 5. Out of Scope
+
+[REQUIREMENT]
+UID: SCOPE-OUT-001
+STATEMENT: Route planning and optimisation are not included.
+
+[REQUIREMENT]
+UID: SCOPE-OUT-002
+STATEMENT: Vehicle maintenance management is not included.
+
+[REQUIREMENT]
+UID: SCOPE-OUT-003
+STATEMENT: Driver payroll management is not included.
+
+[REQUIREMENT]
+UID: SCOPE-OUT-004
+STATEMENT: Building a payment gateway is not included.
+
+[[/SECTION]]
