@@ -61,7 +61,7 @@
 ## NEED-11
 - **Need:** I do not want my phone location shared outside a trip.
 - **Status:** Draft
-- **Source:** INT-03
+- **Source:** INT-02
 - **Conflict:** NEED-13
 
 ## NEED-12
