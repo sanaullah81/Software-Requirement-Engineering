@@ -1,0 +1,34 @@
+UniRide Ambiguity Log
+Lab 10: Requirement Ambiguity Review
+
+1. Original: The app should be user-friendly.
+Fault: Weak and subjective wording.
+Correction: A first-time student shall complete a booking in under 3 minutes without help, in a test with five students.
+
+2. Original: Drivers shall start trips easily.
+Fault: Vague wording.
+Correction: The system shall let a driver start a trip with one action.
+
+3. Original: The system shall be available most of the time.
+Fault: No measurable availability target.
+Correction: The system shall be available at least 98% of each month between 5:00 am and 10:00 pm.
+
+4. Original: The system shall be secure.
+Fault: No measurable security condition.
+Correction: Each user shall sign in with a unique account before personal data is shown.
+
+5. Original: Students and/or staff may cancel bookings.
+Fault: Ambiguous use of and/or.
+Correction: A student or a staff member shall be able to cancel their own booking.
+
+6. Original: Reports shall be generated appropriately.
+Fault: Unclear condition and timing.
+Correction: The system shall produce the daily occupancy report as a PDF by 6:30 am.
+
+7. Original: The system shall support many users.
+Fault: Unquantified quantity.
+Correction: The system shall support 300 simultaneous users.
+
+8. Original: The system shall use a modern database.
+Fault: Design-specific and subjective wording.
+Correction: The system shall store and retrieve student booking records for authorized users.
