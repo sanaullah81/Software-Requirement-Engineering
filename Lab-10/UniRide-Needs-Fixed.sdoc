@@ -1,0 +1,107 @@
+[DOCUMENT]
+TITLE: UniRide Interview Needs
+
+[REQUIREMENT]
+UID: NEED-01
+STATUS: Draft
+TITLE: Seat availability visibility
+STATEMENT: I need to see which seats are taken on each route.
+RATIONALE: Source interview INT-01.
+
+[REQUIREMENT]
+UID: NEED-02
+STATUS: Draft
+TITLE: Route assignment control
+STATEMENT: I need to keep control of which student is assigned to each route.
+RATIONALE: Source interview INT-01.
+
+[REQUIREMENT]
+UID: NEED-03
+STATUS: Draft
+TITLE: Prevent double seat assignment
+STATEMENT: I need to avoid assigning the same seat to two students.
+RATIONALE: Source interview INT-01.
+
+[REQUIREMENT]
+UID: NEED-04
+STATUS: Draft
+TITLE: Transport fee payment status
+STATEMENT: I need to know which students have paid their transport fees.
+RATIONALE: Source interview INT-01.
+
+[REQUIREMENT]
+UID: NEED-05
+STATUS: Draft
+TITLE: Student bus and seat choice
+STATEMENT: I want to choose my own bus and seat.
+RATIONALE: Source interview INT-02. Conflict with NEED-02.
+
+[REQUIREMENT]
+UID: NEED-06
+STATUS: Draft
+TITLE: Bus location information
+STATEMENT: I want to know where my bus is before leaving home.
+RATIONALE: Source interview INT-02.
+
+[REQUIREMENT]
+UID: NEED-07
+STATUS: Draft
+TITLE: Bus delay information
+STATEMENT: I need to know when my bus is delayed.
+RATIONALE: Source interview INT-02.
+
+[REQUIREMENT]
+UID: NEED-08
+STATUS: Draft
+TITLE: Route change information
+STATEMENT: I need to receive information about route changes.
+RATIONALE: Source interview INT-02.
+
+[REQUIREMENT]
+UID: NEED-09
+STATUS: Draft
+TITLE: Full bus information
+STATEMENT: I need to know when a bus has no seats available.
+RATIONALE: Source interview INT-01.
+
+[REQUIREMENT]
+UID: NEED-10
+STATUS: Draft
+TITLE: Booking details
+STATEMENT: I need to view student booking details.
+RATIONALE: Source interview INT-01.
+
+[REQUIREMENT]
+UID: NEED-11
+STATUS: Draft
+TITLE: Location privacy
+STATEMENT: I do not want my phone location shared outside a trip.
+RATIONALE: Source interview INT-02. Conflict with NEED-13.
+
+[REQUIREMENT]
+UID: NEED-12
+STATUS: Draft
+TITLE: Route coverage information
+STATEMENT: I need to know which bus route serves my area.
+RATIONALE: Source interview INT-02.
+
+[REQUIREMENT]
+UID: NEED-13
+STATUS: Draft
+TITLE: Parent bus location access
+STATEMENT: I want to know where the bus is while my child is travelling.
+RATIONALE: Source interview INT-03. Conflict with NEED-11.
+
+[REQUIREMENT]
+UID: NEED-14
+STATUS: Draft
+TITLE: Payment before seat confirmation
+STATEMENT: I need a fee confirmed as paid before a seat is confirmed.
+RATIONALE: Source interview INT-01. Conflict with NEED-15.
+
+[REQUIREMENT]
+UID: NEED-15
+STATUS: Draft
+TITLE: Same-day seat booking
+STATEMENT: I want to book a seat on the day I decide to travel.
+RATIONALE: Source interview INT-02. Conflict with NEED-14.

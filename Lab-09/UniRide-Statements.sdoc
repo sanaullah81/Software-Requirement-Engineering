@@ -1,0 +1,228 @@
+[DOCUMENT]
+TITLE: UniRide Refined Requirements
+
+[GRAMMAR]
+ELEMENTS:
+- TAG: REQUIREMENT
+  FIELDS:
+  - TITLE: UID
+    TYPE: String
+    REQUIRED: True
+  - TITLE: STATUS
+    TYPE: String
+    REQUIRED: True
+  - TITLE: TITLE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: STATEMENT
+    TYPE: String
+    REQUIRED: True
+  - TITLE: RATIONALE
+    TYPE: String
+    REQUIRED: False
+  - TITLE: TYPE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: SOURCE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: PRIORITY
+    TYPE: String
+    REQUIRED: True
+  RELATIONS:
+  - TYPE: Parent
+
+[REQUIREMENT]
+UID: REQ-001
+STATUS: Draft
+TITLE: Display seat availability
+STATEMENT: The system shall display the number of available seats for each bus route for the next trip.
+RATIONALE: This allows transport staff to identify available seats before assigning students.
+TYPE: FR
+SOURCE: INT-01
+PRIORITY: Must
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-01
+
+[REQUIREMENT]
+UID: REQ-002
+STATUS: Draft
+TITLE: Assign students to routes
+STATEMENT: The system shall allow authorized transport staff to assign a student to a bus route.
+RATIONALE: This supports controlled student allocation to transport routes.
+TYPE: FR
+SOURCE: INT-01
+PRIORITY: Must
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-02
+
+[REQUIREMENT]
+UID: REQ-003
+STATUS: Draft
+TITLE: Prevent duplicate seat assignments
+STATEMENT: If a seat is already assigned to a student, the system shall reject another assignment of that seat.
+RATIONALE: This prevents two students from being assigned the same seat.
+TYPE: FR
+SOURCE: INT-01
+PRIORITY: Must
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-03
+
+[REQUIREMENT]
+UID: REQ-004
+STATUS: Draft
+TITLE: Display transport fee status
+STATEMENT: The system shall display the transport fee payment status for each student.
+RATIONALE: This helps transport staff check whether a student's transport fees are paid.
+TYPE: FR
+SOURCE: INT-01
+PRIORITY: Must
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-04
+
+[REQUIREMENT]
+UID: REQ-005
+STATUS: Draft
+TITLE: Allow student seat selection
+STATEMENT: Where student self-selection is enabled, the system shall allow a student to select an available seat on a bus.
+RATIONALE: This supports student choice while retaining the option of staff-controlled assignments.
+TYPE: FR
+SOURCE: INT-02
+PRIORITY: Should
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-05
+
+[REQUIREMENT]
+UID: REQ-006
+STATUS: Draft
+TITLE: Display assigned bus location
+STATEMENT: While a pickup is pending, the system shall display the reported location of the student's assigned bus.
+RATIONALE: This helps students know where their assigned bus is during pickup.
+TYPE: FR
+SOURCE: INT-02
+PRIORITY: Should
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-06
+
+[REQUIREMENT]
+UID: REQ-007
+STATUS: Draft
+TITLE: Notify students about bus delays
+STATEMENT: When a bus is delayed, the system shall notify students who are booked on that bus.
+RATIONALE: This informs students about delays that may affect their journey.
+TYPE: FR
+SOURCE: INT-02
+PRIORITY: Should
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-07
+
+[REQUIREMENT]
+UID: REQ-008
+STATUS: Draft
+TITLE: Notify students about route changes
+STATEMENT: When a route change affects a student's booking, the system shall notify that student.
+RATIONALE: This helps students respond to changes affecting their planned journey.
+TYPE: FR
+SOURCE: INT-02
+PRIORITY: Should
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-08
+
+[REQUIREMENT]
+UID: REQ-009
+STATUS: Draft
+TITLE: Display full bus status
+STATEMENT: When all seats on a bus are assigned, the system shall display the bus status as full.
+RATIONALE: This prevents students and staff from treating a fully assigned bus as available.
+TYPE: FR
+SOURCE: INT-01
+PRIORITY: Must
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-09
+
+[REQUIREMENT]
+UID: REQ-010
+STATUS: Draft
+TITLE: View student booking details
+STATEMENT: The system shall allow authorized transport staff to view student booking details.
+RATIONALE: This helps staff manage and verify student transport bookings.
+TYPE: FR
+SOURCE: INT-01
+PRIORITY: Must
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-10
+
+[REQUIREMENT]
+UID: REQ-011
+STATUS: Draft
+TITLE: Protect student location privacy
+STATEMENT: If a trip is not in progress, the system shall not share the student's phone location.
+RATIONALE: This protects student location privacy outside an active trip.
+TYPE: NFR
+SOURCE: INT-02
+PRIORITY: Must
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-11
+
+[REQUIREMENT]
+UID: REQ-012
+STATUS: Draft
+TITLE: Display routes by selected area
+STATEMENT: The system shall display bus routes that serve the area selected by the student.
+RATIONALE: This helps students find routes that serve their selected area.
+TYPE: FR
+SOURCE: INT-02
+PRIORITY: Should
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-12
+
+[REQUIREMENT]
+UID: REQ-013
+STATUS: Draft
+TITLE: Share bus location with authorized guardians
+STATEMENT: While a linked child is travelling, the system shall display the reported bus location to that child's authorized parent or guardian.
+RATIONALE: This allows authorized guardians to monitor the bus journey while respecting access restrictions.
+TYPE: FR
+SOURCE: INT-03
+PRIORITY: Should
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-13
+
+[REQUIREMENT]
+UID: REQ-014
+STATUS: Draft
+TITLE: Require fee payment before booking confirmation
+STATEMENT: If the transport fee is unpaid, the system shall not confirm the student's seat booking.
+RATIONALE: This ensures that unpaid transport fees do not result in confirmed bookings.
+TYPE: FR
+SOURCE: INT-01
+PRIORITY: Must
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-14
+
+[REQUIREMENT]
+UID: REQ-015
+STATUS: Draft
+TITLE: Request a seat on the travel date
+STATEMENT: When a student requests a booking on the travel date, the system shall allow the student to request an available seat for that date.
+RATIONALE: This supports same-day booking requests without bypassing the fee payment requirement.
+TYPE: FR
+SOURCE: INT-02
+PRIORITY: Should
+RELATIONS:
+- TYPE: Parent
+  VALUE: NEED-15

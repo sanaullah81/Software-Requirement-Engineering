@@ -9,3 +9,19 @@ output/
 # PlantUML JAR
 plantuml.jar
 **/plantuml.jar
+
+# Git history backups
+*-git-backup/
+
+# Preserved original Git histories
+**/.git-preserved/
+
+# Nested Git repositories
+**/.git/
+
+# Duplicate Lab-03 inside Lab-02
+/Lab-02/Lab-03/
+
+# Empty unrelated file
+/git
+/attrib

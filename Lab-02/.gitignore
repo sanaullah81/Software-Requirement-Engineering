@@ -1,0 +1,11 @@
+# Python virtual environments
+.venv/
+**/.venv/
+
+# Generated StrictDoc output
+output/
+**/output/
+
+# PlantUML JAR
+plantuml.jar
+**/plantuml.jar
